@@ -3,232 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Zhaoshan Yang">
   <meta name="description" content="Zhaoshan Yang is a master's student at Tongji University working on robot learning, visual perception, and humanoid loco-manipulation.">
-  <meta name="theme-color" content="#f7f6f2">
+  <meta name="color-scheme" content="light">
   <title>Zhaoshan Yang | Personal Homepage</title>
   <link rel="canonical" href="https://zhaoshanyang.com/">
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #f7f6f2;
-      --ink: #202d2a;
-      --muted: #4e5e55;
-      --line: #d7ddd5;
-      --accent: #275d48;
-      --paper-highlight: #edf1ea;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: .9375rem;
-      line-height: 1.65;
-    }
-
-    h1, h2, h3, p { margin: 0; }
-
-    a {
-      color: var(--accent);
-      text-underline-offset: .2em;
-    }
-
-    a:hover { text-decoration-thickness: 2px; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-
-    .page {
-      width: min(860px, calc(100% - 64px));
-      margin-inline: auto;
-      padding-bottom: 24px;
-    }
-
-    .site-header,
-    .navigation {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .site-header {
-      justify-content: space-between;
-      gap: 9px 20px;
-      padding-block: 19px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .wordmark {
-      color: var(--ink);
-      font-size: .75rem;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-    }
-
-    .navigation { gap: 4px 19px; font-size: .8125rem; }
-    .wordmark, .navigation a { text-decoration: none; }
-    .wordmark:hover, .navigation a:hover { text-decoration: underline; }
-
-    .hero { padding-block: 46px 36px; }
-
-    h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2rem, 1.45rem + 2vw, 2.75rem);
-      font-weight: 400;
-      letter-spacing: -.03em;
-      line-height: 1.1;
-    }
-
-    .affiliation {
-      margin-top: 10px;
-      color: var(--muted);
-      font-size: .875rem;
-    }
-
-    .intro { max-width: 62ch; margin-top: 15px; }
-
-    .text-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px 18px;
-      font-size: .8125rem;
-      font-style: normal;
-      font-weight: 600;
-    }
-
-    .hero .text-links { margin-top: 16px; }
-
-    .section {
-      display: grid;
-      grid-template-columns: 8rem minmax(0, 1fr);
-      gap: 24px;
-      padding-block: 26px;
-      border-top: 1px solid var(--line);
-    }
-
-    h2 {
-      margin-top: 3px;
-      color: var(--accent);
-      font-size: .75rem;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-    }
-
-    h3 { font-size: .9375rem; font-weight: 650; line-height: 1.4; }
-
-    .paper {
-      padding: 14px 17px 15px;
-      background: var(--paper-highlight);
-      border-left: 2px solid #8ba491;
-    }
-
-    .paper h3 { margin-block: 4px; font-size: 1.0625rem; }
-    .paper-meta, .authors, .date { color: var(--muted); font-size: .8125rem; }
-    .authors strong { color: var(--ink); }
-    .paper .summary { margin-top: 9px; }
-    .paper .text-links { margin-top: 9px; }
-
-    .entries { margin: 0; padding: 0; list-style: none; }
-
-    .entries li + li {
-      margin-top: 12px;
-      padding-top: 12px;
-      border-top: 1px solid var(--line);
-    }
-
-    .entries p { margin-top: 3px; color: var(--muted); }
-
-    .education-item {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 3px 16px;
-    }
-
-    @media (max-width: 560px) {
-      .page { width: calc(100% - 40px); }
-      .site-header { padding-block: 15px; }
-      .navigation { column-gap: 15px; }
-      .hero { padding-block: 32px 26px; }
-      .section { grid-template-columns: 1fr; gap: 11px; padding-block: 21px; }
-      h2 { margin-top: 0; }
-      .paper { padding: 12px 13px; }
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="stylesheet.css">
 </head>
 <body>
-  <div class="page" id="top">
-    <header class="site-header">
-      <a class="wordmark" href="#top">Zhaoshan Yang</a>
-      <nav class="navigation" aria-label="Main navigation">
-        <a href="#research">Research</a>
-        <a href="#education">Education</a>
-        <a href="#notes">Notes</a>
-      </nav>
+  <main class="page" id="top">
+    <header class="bio">
+      <h1 class="name">Zhaoshan Yang</h1>
+      <p class="bio-text">
+        I’m a master’s student in the School of Mechanical Engineering at Tongji University. My research focuses on robot learning for humanoid loco-manipulation, particularly multi-view perception and learning whole-body control in simulation.
+      </p>
+      <address class="bio-links" id="contact" aria-label="Contact and profiles">
+        <a href="mailto:2430534@tongji.edu.cn">Email</a>
+        <span aria-hidden="true">/</span>
+        <a href="https://openreview.net/profile?id=%7EZhaoshan_Yang1">OpenReview</a>
+        <span aria-hidden="true">/</span>
+        <a href="https://github.com/xiaooai">GitHub</a>
+      </address>
     </header>
-    <main>
-      <div class="hero">
-        <h1>Zhaoshan Yang</h1>
-        <p class="affiliation">Master’s student, School of Mechanical Engineering, Tongji University</p>
-        <p class="intro">I work on robot learning for humanoid loco-manipulation, with a focus on combining multiple camera views and learning whole-body control in simulation.</p>
-        <address id="contact" class="text-links" aria-label="Contact and profiles">
-          <a href="mailto:2430534@tongji.edu.cn">2430534@tongji.edu.cn</a>
-          <a href="https://openreview.net/profile?id=%7EZhaoshan_Yang1">OpenReview</a>
-          <a href="https://github.com/xiaooai">GitHub</a>
-        </address>
-      </div>
 
-      <section class="section" id="research" aria-labelledby="research-title">
-        <h2 id="research-title">Research</h2>
-        <article class="paper" aria-labelledby="beyondego-title">
-          <p class="paper-meta">arXiv preprint · <time datetime="2026-11">November 2026</time></p>
-          <h3 id="beyondego-title">BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight</h3>
-          <p class="authors"><strong>Zhaoshan Yang</strong>, Chenglei Li, Haoyu Lei, Yutao Zhang, Yuyu Yang, Zhuo Chen, Ling Ding, Zhongxing Ren, Yi Gu, Heyang Zhang, Peng Su, Jin Pan</p>
-          <p class="summary">BeyondEgo combines head-mounted and external camera views and learns to predict future visual features during training. The paper evaluates the approach on five simulated whole-body tasks in the HELM benchmark.</p>
-          <div class="text-links">
-            <a href="https://arxiv.org/abs/2611.27047">arXiv</a>
+    <section class="section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <article class="paper highlighted" aria-labelledby="beyondego-title">
+        <figure class="paper-media">
+          <a href="https://arxiv.org/html/2611.27047v3" aria-label="View the BeyondEgo figure in the paper">
+            <img src="images/beyondego.png" width="920" height="425" alt="A humanoid carries a box. BeyondEgo combines its head-camera view and an external view, and predicts future features during training.">
+          </a>
+          <figcaption>
+            <a href="https://arxiv.org/html/2611.27047v3">Figure 1, Yang et al.</a>
+            · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>
+          </figcaption>
+        </figure>
+        <div class="paper-info">
+          <h3 id="beyondego-title"><a href="https://arxiv.org/abs/2611.27047">BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight</a></h3>
+          <p class="paper-authors"><strong>Zhaoshan Yang</strong>, Chenglei Li, Haoyu Lei, Yutao Zhang, Yuyu Yang, Zhuo Chen, Ling Ding, Zhongxing Ren, Yi Gu, Heyang Zhang, Peng Su, Jin Pan</p>
+          <p class="paper-venue"><em>arXiv preprint</em>, <time datetime="2026-11">November 2026</time></p>
+          <p class="paper-links">
+            <a href="https://arxiv.org/abs/2611.27047">arXiv</a> /
             <a href="https://arxiv.org/pdf/2611.27047" aria-label="BeyondEgo paper PDF">PDF</a>
+          </p>
+          <p class="paper-desc">BeyondEgo combines head-mounted and external camera views and learns to predict future visual features during training. The paper evaluates the approach on five simulated whole-body tasks in the HELM benchmark.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <ul class="entries" role="list">
+        <li class="education-item">
+          <div>
+            <h3>Master’s studies, Tongji University</h3>
+            <p>School of Mechanical Engineering</p>
           </div>
-        </article>
-      </section>
+          <span class="date"><time datetime="2024">2024</time>–present</span>
+        </li>
+        <li class="education-item">
+          <h3>Undergraduate studies, Tongji University</h3>
+          <span class="date"><time datetime="2020">2020</time>–<time datetime="2024">2024</time></span>
+        </li>
+      </ul>
+    </section>
 
-      <section class="section" id="education" aria-labelledby="education-title">
-        <h2 id="education-title">Education</h2>
-        <ul class="entries" role="list">
-          <li class="education-item">
-            <div>
-              <h3>Master’s studies</h3>
-              <p>School of Mechanical Engineering, Tongji University</p>
-            </div>
-            <span class="date"><time datetime="2024">2024</time>–present</span>
-          </li>
-          <li class="education-item">
-            <div>
-              <h3>Undergraduate studies</h3>
-              <p>Tongji University</p>
-            </div>
-            <span class="date"><time datetime="2020">2020</time>–<time datetime="2024">2024</time></span>
-          </li>
-        </ul>
-      </section>
+    <section class="section" id="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">Notes &amp; Tools</h2>
+      <ul class="entries" role="list">
+        <li>
+          <h3><a href="https://xiaooai.github.io/AI-Book/">AI Reading Notes</a></h3>
+          <p>Chinese-language reading notes on AI papers, organized by research topic.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/xiaooai/paper-research">Paper Lens</a></h3>
+          <p>A local tool for organizing paper summaries, methods, experimental results, and reading progress.</p>
+        </li>
+      </ul>
+    </section>
 
-      <section class="section" id="notes" aria-labelledby="notes-title">
-        <h2 id="notes-title">Notes &amp; Tools</h2>
-        <ul class="entries" role="list">
-          <li>
-            <h3><a href="https://xiaooai.github.io/AI-Book/">AI Reading Notes</a></h3>
-            <p>Chinese-language reading notes on AI papers, organized by research topic.</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/xiaooai/paper-research">Paper Lens</a></h3>
-            <p>A local tool for organizing paper summaries, methods, experimental results, and reading progress.</p>
-          </li>
-        </ul>
-      </section>
-    </main>
-  </div>
+    <footer class="site-footer">
+      Based on <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron’s homepage template</a>.
+    </footer>
+  </main>
 </body>
 </html>
