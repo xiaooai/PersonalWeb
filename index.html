@@ -9,7 +9,7 @@
   <title>Zhaoshan Yang | Personal Homepage</title>
   <link rel="canonical" href="https://zhaoshanyang.com/">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="stylesheet.css?v=2">
 </head>
 <body>
   <main class="page" id="top">
@@ -30,14 +30,12 @@
     <section class="section" id="research" aria-labelledby="research-title">
       <h2 id="research-title">Research</h2>
       <article class="paper highlighted" aria-labelledby="beyondego-title">
-        <figure class="paper-media">
-          <a href="https://arxiv.org/html/2611.27047v3" aria-label="View the BeyondEgo figure in the paper">
-            <img src="images/beyondego.png" width="920" height="425" alt="A humanoid carries a box. BeyondEgo combines its head-camera view and an external view, and predicts future features during training.">
+        <figure class="paper-media" itemscope itemtype="https://schema.org/ImageObject">
+          <meta itemprop="creditText" content="Figure 1 from BeyondEgo, by Zhaoshan Yang et al.">
+          <link itemprop="license" href="https://creativecommons.org/licenses/by/4.0/">
+          <a href="https://arxiv.org/html/2611.27047v3" aria-label="View Figure 1 in the BeyondEgo paper">
+            <img itemprop="contentUrl" src="images/beyondego.png" width="920" height="425" alt="A humanoid carries a box. BeyondEgo combines its head-camera view and an external view, and predicts future features during training.">
           </a>
-          <figcaption>
-            <a href="https://arxiv.org/html/2611.27047v3">Figure 1, Yang et al.</a>
-            · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>
-          </figcaption>
         </figure>
         <div class="paper-info">
           <h3 id="beyondego-title"><a href="https://arxiv.org/abs/2611.27047">BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight</a></h3>
@@ -49,6 +47,10 @@
           </p>
           <p class="paper-desc">BeyondEgo combines head-mounted and external camera views and learns to predict future visual features during training. The paper evaluates the approach on five simulated whole-body tasks in the HELM benchmark.</p>
         </div>
+      </article>
+      <article class="paper paper-text" aria-labelledby="prompt-as-bridge-title">
+        <h3 id="prompt-as-bridge-title"><a href="https://openreview.net/forum?id=gAvBV7WZfh">Prompt as Bridge: Distilling Scene-Grounded Prompt from VLM to Augment World Action Model</a></h3>
+        <p class="paper-venue"><em>OpenReview manuscript</em>, <time datetime="2026">2026</time></p>
       </article>
     </section>
 
@@ -82,10 +84,6 @@
         </li>
       </ul>
     </section>
-
-    <footer class="site-footer">
-      Based on <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron’s homepage template</a>.
-    </footer>
   </main>
 </body>
 </html>
