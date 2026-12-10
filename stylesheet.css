@@ -80,10 +80,16 @@ a:focus-visible {
 }
 
 .name {
-  font-size: 2rem;
+  font-size: clamp(1.75rem, 6vw, 2rem);
   font-weight: 400;
   line-height: 1.2;
   text-align: center;
+}
+
+.name-zh {
+  display: inline-block;
+  font-size: .8em;
+  white-space: nowrap;
 }
 
 .bio-text { margin-top: 1rem; }
