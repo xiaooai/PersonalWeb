@@ -60,9 +60,23 @@ a:focus-visible {
 }
 
 .bio {
-  max-width: 37rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(9rem, 24vw, 12rem);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 3rem);
+  max-width: 44rem;
   margin-inline: auto;
   padding-block: 2.6rem 2.2rem;
+}
+
+.bio-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 86%;
+  border-radius: 50%;
 }
 
 .name {
@@ -143,7 +157,13 @@ h3 { font-size: 1em; line-height: 1.4; }
 
 @media (max-width: 560px) {
   .page { width: calc(100% - 32px); }
-  .bio { padding-block: 1.8rem; }
+  .bio {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.1rem;
+    max-width: 32rem;
+    padding-block: 1.8rem;
+  }
+  .bio-photo { grid-row: 1; width: 8.5rem; justify-self: center; }
   .paper { grid-template-columns: minmax(0, 1fr); gap: .65rem; padding: .85rem; }
   .paper-media { width: min(100%, 22rem); }
 }
